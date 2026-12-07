@@ -1,6 +1,6 @@
 # متجر زهور اللوتس | Lotus Flowers EG 🌸
 
-[![Live Demo](https://img.shields.io/badge/Demo-Live_on_Vercel-black?style=flat-square&logo=vercel&logoColor=white)](https://lotus-flowers-store-8f9bus0ec-hossam17.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Demo-Live_on_Vercel-black?style=flat-square&logo=vercel&logoColor=white)](https://lotus-flowers-store.vercel.app)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#)
 [![Database](https://img.shields.io/badge/Database-Supabase_PostgreSQL-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com)
 [![Styling](https://img.shields.io/badge/CSS3-Luxury_Gold_%26_Dark-1572B6?style=flat-square&logo=css3&logoColor=white)](#)
@@ -93,4 +93,4 @@ node server.js
 
 ## 🔑 بيانات الدخول للإدارة (Super Admin):
 * **رقم الهاتف:** `01105746118`
-* **كلمة المرور الافتراضية:** `lotus2026`
+* **كلمة المرور الافتراضية:** `<configure-via-admin-modal>`
